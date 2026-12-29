@@ -1,0 +1,5 @@
+print(float(3.14))
+print(float(True))
+print(float(False))
+print(float("4"))
+print(float(4.99))

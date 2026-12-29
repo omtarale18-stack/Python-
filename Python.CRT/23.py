@@ -1,0 +1,5 @@
+print(complex(3.14))
+print(complex(True))
+print(complex(False))
+print(complex("4"))
+print(complex(4.99))
